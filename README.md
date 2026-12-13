@@ -78,6 +78,11 @@ python -u swirlrip.py rip-redump --drive E: --out rip_game --dat "Sega - Dreamca
 
 For detailed usage, options, troubleshooting, and supported scope, see [docs/SWIRLRIP.md](docs/SWIRLRIP.md) (or [docs/SWIRLRIP_JA.md](docs/SWIRLRIP_JA.md) in Japanese).
 
+## Ripping Tips
+
+- If ripping stalls or fails to make progress, try ejecting the tray, rotating the disc slightly by hand before closing it again, and resuming (progress is saved in `.trackNN.partial` checkpoints), or gently cleaning the disc surface.
+- Likely due to the optical characteristics of GD-ROM media, reading is more sensitive than with standard CD-ROM or DVD-ROM discs. Depending on the condition of the disc, some discs may not be readable.
+
 ## Tests
 
 Automated tests run without an optical drive:
